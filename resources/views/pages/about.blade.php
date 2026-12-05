@@ -289,31 +289,19 @@
                 <div class="lg:col-span-7 space-y-5 text-slate-700 leading-relaxed text-xs sm:text-sm lg:text-base">
                     
                     <p>
-                        <strong>Kunal Shah, Pharm.D.</strong>, is a <strong>Doctor of Pharmacy graduate of St. John's University (2005)</strong> with <strong>over 26 years of experience</strong> in retail and community pharmacy practice. Throughout his career, he has been committed to delivering high-quality pharmaceutical care, promoting preventive healthcare, and building meaningful relationships with patients and the communities he serves.
+                        I am a <strong>Doctor of Pharmacy (Pharm.D.) graduate of St. John's University (2005)</strong> with <strong>over 26 years of experience</strong> in retail and community pharmacy practice. Throughout my career, I have been committed to delivering high-quality pharmaceutical care, promoting preventive healthcare, and building meaningful relationships with patients and the communities I serve.
                     </p>
 
                     <p>
-                        Kunal began his professional career at <strong>Walgreens Pharmacy</strong>, where he spent <strong>six years as a Staff Pharmacist</strong>, building a strong foundation in retail pharmacy operations, medication management, prescription dispensing, patient counseling, and collaborative healthcare services&mdash;an experience that shaped his patient-first philosophy and strengthened his passion for community-based healthcare.
+                        I began my professional career at <strong>Walgreens Pharmacy</strong>, where I spent <strong>six years as a Staff Pharmacist</strong>. During this time, I developed a strong foundation in retail pharmacy operations, medication management, prescription dispensing, patient counseling, and collaborative healthcare services. This experience helped shape my patient-first philosophy and strengthened my passion for community-based healthcare.
                     </p>
 
                     <p>
-                        For the <strong>past 20 years</strong>, he has proudly served the South Bronx community through <strong>R &amp; S Pioneer Pharmacy</strong>. As the owner of <strong>R &amp; S Pioneer Pharmacy in the Bronx, NY</strong>, and <strong>Community Pharmacy in Jamaica, NY</strong>, Kunal takes great pride in operating independent neighborhood pharmacies focused on personalized patient care, accessibility, and lasting relationships with patients and healthcare providers.
+                        For the <strong>past 20 years</strong>, I have proudly served the South Bronx community through <strong>R &amp; S Pioneer Pharmacy</strong>. As the owner of <strong>R &amp; S Pioneer Pharmacy in the Bronx, NY</strong>, and <strong>Community Pharmacy in Jamaica, NY</strong>, I take great pride in operating independent neighborhood pharmacies that focus on personalized patient care, accessibility, and building lasting relationships with patients and healthcare providers.
                     </p>
 
-                    <!-- Stylized Modern Quote Callout -->
-                    <div class="p-5 sm:p-7 bg-gradient-to-br from-slate-50 via-[#F8FAFC] to-white rounded-2xl sm:rounded-3xl border-l-4 border-[#C1272D] border border-slate-100 shadow-sm relative space-y-3">
-                        <svg class="w-8 h-8 text-[#C1272D]/20 absolute top-4 right-4" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
-                        <p class="text-slate-800 italic text-xs sm:text-sm lg:text-[15px] leading-relaxed relative z-10">
-                            "A community pharmacy should be more than a place to fill prescriptions&mdash;it should be a trusted healthcare destination where patients receive individualized attention, reliable guidance, and compassionate support. My professional mission is to combine clinical knowledge, business leadership, and compassionate patient care to make a lasting difference in the health and well-being of the communities I serve."
-                        </p>
-                        <div class="pt-1 flex items-center gap-2">
-                            <span class="w-4 h-0.5 bg-[#C1272D]"></span>
-                            <span class="text-xs text-[#C1272D] font-extrabold tracking-wider uppercase">Kunal Shah, Pharm.D. &bull; Owner, R &amp; S Pioneer Pharmacy &amp; Community Pharmacy</span>
-                        </div>
-                    </div>
-
                     <p>
-                        Passionate about improving medication adherence, promoting wellness, supporting patients with chronic conditions, and expanding access to essential healthcare services, Kunal continues to evolve alongside modern healthcare while preserving the personal relationships, trust, and neighborhood service&mdash;including Dispill &amp; Cold Seal multi-dose adherence packaging&mdash;that make independent pharmacy so valuable.
+                        In addition to my Doctor of Pharmacy degree, I hold several professional certifications and credentials that allow me to provide expanded services to the communities I serve.
                     </p>
 
                     <!-- 4 Credential & Clinical Focus Cards -->
@@ -348,6 +336,26 @@
                             </div>
                             <strong class="block text-xs font-bold text-[#0B2F5C]">Notary Public &amp; Adherence Care</strong>
                             <p class="text-[11px] text-slate-500 leading-normal">Community notarial services alongside Dispill &amp; Cold Seal blister packaging.</p>
+                        </div>
+                    </div>
+
+                    <p>
+                        As an independent pharmacy owner, I believe that a community pharmacy should be more than a place to fill prescriptions. It should be a trusted healthcare destination where patients receive individualized attention, reliable guidance, and compassionate support. I am passionate about improving medication adherence, promoting wellness, supporting patients with chronic conditions, and expanding access to essential healthcare services.
+                    </p>
+
+                    <p>
+                        Over the years, I have developed a deep appreciation for the important role independent pharmacies play in strengthening local communities. My goal is to continue evolving with the healthcare industry while maintaining the personal relationships, trust, and service that make community pharmacy so valuable.
+                    </p>
+
+                    <!-- Stylized Modern Quote Callout -->
+                    <div class="p-5 sm:p-7 bg-gradient-to-br from-slate-50 via-[#F8FAFC] to-white rounded-2xl sm:rounded-3xl border-l-4 border-[#C1272D] border border-slate-100 shadow-sm relative space-y-3">
+                        <svg class="w-8 h-8 text-[#C1272D]/20 absolute top-4 right-4" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+                        <p class="text-slate-800 italic text-xs sm:text-sm lg:text-[15px] leading-relaxed relative z-10">
+                            "My professional mission is to combine clinical knowledge, business leadership, and compassionate patient care to make a lasting difference in the health and well-being of the communities I serve."
+                        </p>
+                        <div class="pt-1 flex items-center gap-2">
+                            <span class="w-4 h-0.5 bg-[#C1272D]"></span>
+                            <span class="text-xs text-[#C1272D] font-extrabold tracking-wider uppercase">Kunal Shah, Pharm.D. &bull; Owner, R &amp; S Pioneer Pharmacy &amp; Community Pharmacy</span>
                         </div>
                     </div>
 
