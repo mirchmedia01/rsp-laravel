@@ -147,7 +147,7 @@
 </div>
 
 <!-- Pharmacist Kunal Shah Bio Section (Redesigned Executive Clinical Layout) -->
-<section class="py-14 sm:py-20 lg:py-28 bg-gradient-to-b from-white via-[#F8FAFC] to-white relative overflow-hidden">
+<section class="py-14 sm:py-20 lg:py-28 bg-gradient-to-b from-white via-[#F8FAFC] to-white relative overflow-x-clip">
     <!-- Subtle background decorative glow -->
     <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#E8F0FE]/40 rounded-full blur-3xl pointer-events-none -z-10"></div>
 
@@ -205,11 +205,11 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
                 
                 <!-- Left Column: Visual Photography & Credentials (5 cols) -->
-                <div class="lg:col-span-5 space-y-5">
+                <div class="lg:col-span-5 space-y-5 lg:sticky lg:top-24 lg:self-start">
                     
                     <!-- Framed Head Pharmacist Portrait -->
                     <div class="rounded-3xl overflow-hidden shadow-xl border border-slate-200 relative group">
-                        <img src="{{ asset('images/kunal-shah.jpg') }}" alt="Kunal Shah, Pharm.D., Head Pharmacist & Owner at R & S Pioneer Pharmacy" class="w-full aspect-[4/5] object-cover object-top group-hover:scale-105 transition duration-500">
+                        <img src="{{ asset('images/kunal-shah.jpg') }}" alt="Kunal Shah, Pharm.D., Head Pharmacist & Owner at R & S Pioneer Pharmacy" class="w-full aspect-[4/5] lg:aspect-square object-cover object-top group-hover:scale-105 transition duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-[#071E3C]/90 via-transparent to-transparent flex items-end p-4">
                             <div class="flex items-center gap-2 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-xl shadow text-xs font-bold text-[#0B2F5C]">
                                 <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
