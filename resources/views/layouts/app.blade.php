@@ -410,7 +410,7 @@
             </div>
 
             <div class="pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500 text-center md:text-left">
-                <p>&copy; {{ date('Y') }} R &amp; S Pioneer Pharmacy. All Rights Reserved. Celebrating 20 Years of Community Care.</p>
+                <p>&copy; {{ date('Y') }} R &amp; S Pioneer Pharmacy. All Rights Reserved. Celebrating 20 Years of Community Care.<span class="mt-2 block">Made with love by <a href="https://www.mirchmedia.com" target="_blank" rel="noopener" class="underline">Mirch Media</a></span></p>
                 <p>1018 Ogden Ave, Bronx NY 10452 &bull; Licensed by NY State Board of Pharmacy</p>
             </div>
         </div>
